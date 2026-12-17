@@ -21,7 +21,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+body{font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased;}
 img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -31,24 +31,13 @@ h2{font-size:clamp(24px,4.6vw,34px);line-height:1.45;margin:8px 0 14px}
 section{padding:72px 0}
 .alt{background:var(--bg2)}
 
-.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .who{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700}
 .mark{width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px}
 .who small{display:block;font-weight:400;color:var(--sub);font-size:11.5px;line-height:1.3}
 .top .mini{font-size:13.5px;font-weight:700;text-decoration:none;color:#fff;background:var(--red);padding:8px 16px;border-radius:999px}
 
-.hero{padding:28px 0 64px}
-.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(30px,6.4vw,52px);line-height:1.32;letter-spacing:.01em}
-.hero h1 em{font-style:normal;color:var(--red)}
-.hero p.lead{margin:18px 0 26px;font-size:16.5px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
-.chip{font-size:13.5px;font-weight:700;padding:7px 14px;border-radius:999px;background:var(--red-soft);color:var(--red)}
-.photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 24px 48px -24px rgba(29,33,39,.35)}
-.photo img{width:100%;height:100%;object-fit:cover}
-.photo .tag{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:14px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,.12)}
-.photo .tag b{color:var(--red)}
 
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;padding:17px 20px;border-radius:14px;background:var(--red);color:#fff;font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 10px 24px -10px rgba(148,30,35,.6);transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
@@ -56,14 +45,6 @@ section{padding:72px 0}
 .btn .arrow{font-size:20px;line-height:1}
 .note{font-size:12.5px;color:var(--sub);margin-top:10px}
 
-.worry{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.worry li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;font-weight:700;font-size:15.5px;line-height:1.7}
-.worry li span{display:block;color:var(--red);margin-bottom:8px;line-height:0}
-.stats{display:flex;gap:10px;margin:0 0 22px}
-.stat{flex:1;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff}
-.stat small{display:block;font-size:12.5px;color:#5b6168;font-weight:700}
-.stat b{font-size:22px;color:var(--ink)}
-.stat b span{font-size:13px;margin-left:2px}
 .answer{margin-top:22px;font-size:16px;font-weight:700}
 .answer b{color:var(--red)}
 
@@ -88,7 +69,7 @@ details p{font-size:14px;color:var(--sub);margin-top:6px;padding-bottom:4px}
 .reason h3{font-size:18.5px;margin-bottom:4px}
 .reason p{font-size:14.5px;color:var(--sub)}
 
-.tabs{display:inline-flex;background:var(--bg2);border-radius:999px;padding:5px;margin:26px 0 18px;gap:4px;flex-wrap:wrap}
+.tabs{display:inline-flex;background:#E9EBEF;border-radius:999px;padding:5px;margin:26px 0 18px;gap:4px;flex-wrap:wrap}
 .tab{border:0;background:transparent;font:inherit;font-weight:700;font-size:14.5px;padding:10px 18px;border-radius:999px;cursor:pointer;color:var(--sub)}
 .tab[aria-selected="true"]{background:#fff;color:var(--red);box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .panel{display:none}
@@ -127,7 +108,7 @@ details p{font-size:14px;color:var(--sub);margin-top:6px;padding-bottom:4px}
 .cta .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);margin-top:10px}
 .cta .note{color:#fff;opacity:.8}
 
-footer{padding:36px 0 40px;font-size:12.5px;color:var(--sub);border-top:1px solid var(--line)}
+footer{padding:36px 0 110px;font-size:12.5px;color:var(--sub);border-top:1px solid var(--line)}
 footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);border-top:1px solid var(--line);display:none}
@@ -138,11 +119,79 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 
+
+.top{position:fixed;left:0;right:0}
+.top nav{display:flex;align-items:center;gap:18px}
+.top nav a.t{font-size:13.5px;font-weight:700;text-decoration:none;padding:10px 4px}
+#price,#service{scroll-margin-top:50px}
+.film{--paper:#F7F7F3;background:var(--paper);position:relative}
+.stage{position:relative;overflow:hidden}
+.vid{display:none}
+.scene{padding:96px 20px 56px;max-width:1080px;margin:0 auto}
+.scene h1{font-size:clamp(33px,8.8vw,60px);line-height:1.32}
+.scene h1 em,.scene h2 em{font-style:normal;color:var(--red)}
+.scene h2{font-size:clamp(27px,7vw,44px);line-height:1.4;margin:0 0 12px}
+.scene p{font-size:16px;line-height:1.8}
+.scene .btn{margin-top:24px}
+.big{font-weight:700;font-size:clamp(58px,17vw,108px);line-height:1.1;color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
+.big small{font-size:.34em;color:var(--ink);margin:0 .15em}
+.troubles{list-style:none;margin-top:26px}
+.troubles li{font-weight:700;font-size:18px;line-height:1.65;padding:18px 0;border-top:1px solid #D9DAD3}
+.troubles li:last-child{border-bottom:1px solid #D9DAD3}
+.ba{position:relative;margin-top:20px;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#ddd;max-width:640px}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 50% 0 0)}
+.ba i{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1px;background:#fff}
+.ba b{position:absolute;bottom:12px;font-size:13px;line-height:1;padding:8px 11px;border-radius:7px;color:#fff}
+.ba .lb{right:12px;background:var(--ink)}
+.ba .la{left:12px;background:var(--red)}
+.cap{font-size:12.5px!important;color:var(--sub);margin-top:10px}
+.hint{display:none}
+.outro .scene{text-align:left}
+.outro .btn.ghost{background:rgba(255,255,255,.9)}
+.src{font-size:11.5px;line-height:1.7;margin-top:14px}
+
+.motion .film.run{height:460vh}
+.motion .outro.run{height:130vh}
+.motion .run .stage{position:sticky;top:0;height:100vh;height:100svh}
+.motion .run .vid{display:block;position:absolute;inset:0;overflow:hidden;will-change:opacity}
+.motion .run .vid video{position:absolute;left:0;bottom:0;width:100%;height:max(80%,177.78vw);object-fit:cover;transform-origin:50% 60%;will-change:transform}
+.motion .run .vid::after{content:"";position:absolute;left:0;right:0;top:0;height:62%;background:linear-gradient(#F7F7F3 0,#F7F7F3 28%,rgba(247,247,243,.8) 46%,rgba(247,247,243,0) 100%)}
+.motion .outro.run .vid::after{height:72%}
+.motion .run .scene{position:absolute;inset:0;max-width:none;padding:92px 22px 0;opacity:0;visibility:hidden;will-change:opacity,transform}
+.motion .film.run .scene:first-of-type{opacity:1;visibility:visible}
+.motion .troubles li{opacity:0}
+.motion .ba .after{clip-path:inset(0 100% 0 0)}
+.motion .ba i{left:0;will-change:transform}
+.motion .hint{display:block;position:absolute;left:0;right:0;bottom:98px;width:max-content;margin:0 auto;padding:9px 16px;border-radius:999px;background:rgba(20,30,40,.72);font-size:13px;line-height:1;font-weight:700;color:#fff}
+.motion .hint::after{content:"↓";display:inline-block;margin-left:7px;animation:drip 1.6s ease-in-out infinite}
+@keyframes drip{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+
 @media (max-width:860px){
-  .hero .grid{grid-template-columns:1fr;gap:26px}
-  .photo{aspect-ratio:4/3;order:-1}
+  .film .s1 .btn{display:none}
+  .motion .run .s4{display:flex;flex-direction:column;justify-content:center;padding:60px 22px 84px}
+  .motion .run .s4 .ba{width:100%;flex:none}
+  .top nav a.t{display:inline-block}
+}
+@media (min-width:861px){
+  .motion .run .scene{width:50%;right:auto;padding:0 24px 0 max(40px,calc(50vw - 560px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+  .motion .run .vid{left:auto;right:0;width:56%}
+  .motion .run .vid video{left:3px;width:calc(100% - 3px);bottom:auto;top:min(0px,calc((100vh - 99.56vw)*.12));height:max(100%,99.56vw)}
+  .motion .run .vid.b video{top:min(0px,calc((100vh - 99.56vw)*.6))}
+  .motion .run .vid.c video{top:min(0px,calc((100vh - 99.56vw)*.5))}
+  .motion .run .vid::after,.motion .outro.run .vid::after{height:100%;right:auto;width:32%;background:linear-gradient(90deg,#F7F7F3 5%,rgba(247,247,243,0))}
+  .motion .run .s4{width:100%;align-items:center;padding:60px 40px 0}
+  .motion .run .s4 .ba{width:min(820px,calc((100vh - 300px)*1.333));max-width:none}
+  .motion .hint{bottom:28px;left:max(40px,calc(50vw - 560px));margin:0}
+  .troubles{width:100%}
+}
+@media (max-height:600px){
+  .scene h1{font-size:30px}
+  .troubles li{padding:10px 0;font-size:16px}
+}
+
+@media (max-width:860px){
   .cards,.cases{grid-template-columns:1fr}
-  .worry{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr}
   .dock{display:block}
   .top .mini{display:none}
@@ -167,51 +216,54 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header class="top">
   <div class="wrap">
     <div class="who"><span class="mark">清</span><span>神奈川の清掃のご相談</span></div>
-    <a class="mini js-form" href="#contact">清掃のご相談</a>
+    <nav><a class="t" href="#price">料金</a><a class="mini js-form" href="#contact">清掃のご相談</a></nav>
   </div>
 </header>
 
 <main>
-<section class="hero">
-  <div class="wrap grid">
-    <div class="reveal">
-      <span class="eyebrow">KANAGAWA CLEANING</span>
+<section class="film" id="film" style="padding:0">
+  <div class="stage">
+    <div class="vid a" aria-hidden="true"><video muted playsinline preload="none" data-src="mov/a.mp4" data-poster="mov/a.webp"></video></div>
+    <div class="vid b" aria-hidden="true"><video muted playsinline preload="none" data-src="mov/b.mp4"></video></div>
+    <div class="scene s1">
       <h1>神奈川の清掃、<br><em>月1回から</em><br>ご相談ください。</h1>
-      <p class="lead">ビル・マンションの共用部、事務所、施設の清掃をお受けしています。現地を拝見して、建物に合った清掃をご提案します。</p>
-      <div class="stats">
-        <div class="stat"><small>東京・神奈川・埼玉・千葉</small><b>約15,000<span>件</span></b></div>
-        <div class="stat"><small>うち神奈川</small><b>約2,500<span>件</span></b></div>
-      </div>
-      <div class="chips">
-        <span class="chip">日常清掃は月1回から</span>
-        <span class="chip">床・窓の定期清掃</span>
-        <span class="chip">毎回の作業を報告</span>
-      </div>
+      <p style="margin-top:12px">ビル・マンションの共用部、事務所、施設の清掃をお受けしています。</p>
       <a class="btn js-form" href="#contact">清掃について相談する <span class="arrow">›</span></a>
+      <div class="hint" aria-hidden="true">スクロール</div>
     </div>
-    <div class="photo reveal">
-      <img src="img/hero.jpg" alt="清掃を終えたマンションの石張りの通路" width="1400" height="1050">
-      <div class="tag">清掃後の共用通路 <b>｜</b> 実際の現場写真</div>
+    <div class="scene s2">
+      <h2>清掃のこと、<br>こんなお悩みは<br>ありませんか？</h2>
+      <ul class="troubles">
+        <li>今の清掃会社に頼んでいるけれど、仕上がりにムラがある</li>
+        <li>いつ、どこを掃除したのかが分からない</li>
+        <li>小さな物件や月1回だけでは、断られてしまう</li>
+      </ul>
     </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <span class="eyebrow">こんなことで困っていませんか？</span>
-    <h2>清掃のこと、こんなお悩みはありませんか？</h2>
-    <ul class="worry">
-      <li class="reveal"><span><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M6 20c0-4 2-7 6-7s6 3 6 7"/><path d="M17 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg></span>今の清掃会社に頼んでいるけれど、仕上がりにムラがある</li>
-      <li class="reveal"><span><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12h6M9 16h4"/></svg></span>いつ、どこを掃除したのかが分からない</li>
-      <li class="reveal"><span><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M10 7h1M13 7h1M10 11h1M13 11h1M10 15h1M13 15h1"/><path d="M11 21v-3h2v3"/></svg></span>小さな物件や月1回だけでは、断られてしまう</li>
-    </ul>
-    <p class="answer reveal">Build's は、<b>清掃を本業にするオーナー</b>が担当し、<b>毎回の作業を報告</b>します。月1回の小さなご依頼からお受けしています。</p>
+    <div class="scene s3">
+      <h2>神奈川でお任せ<br>いただいている清掃</h2>
+      <div class="big"><small>約</small><span id="cnt">2,500</span><small>件</small></div>
+      <p style="margin-top:8px">東京・神奈川・埼玉・千葉の1都3県では約15,000件です。</p>
+    </div>
+    <div class="scene s4">
+      <h2>柵の下の<em>黒ずみ</em>を落とす</h2>
+      <div class="ba">
+        <img src="img/before.jpg" alt="清掃前。共用廊下の柵の下に黒ずみが残っている" width="1200" height="900">
+        <img class="after" src="img/after.jpg" alt="清掃後。柵の下の黒ずみが落ちている" width="1200" height="900">
+        <i></i><b class="lb">清掃前</b><b class="la">清掃後</b>
+      </div>
+      <p class="cap">実際の現場写真です。清掃前と清掃後で、撮影の角度が少し違います。</p>
+    </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <span class="eyebrow">SERVICE</span>
+    <p class="answer reveal" style="margin:0;font-size:18px">Build's は、<b>清掃を本業にするオーナー</b>が担当し、<b>毎回の作業を報告</b>します。月1回の小さなご依頼からお受けしています。</p>
+  </div>
+</section>
+
+<section class="alt" id="service">
+  <div class="wrap">
     <h2>お任せいただける清掃</h2>
     <p class="lead">気になる項目をひらくと、よくいただく質問への答えが読めます。</p>
     <div class="cards">
@@ -247,9 +299,8 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap">
-    <span class="eyebrow">WHY BUILD'S</span>
     <h2>Build's が選ばれている理由</h2>
     <div class="reasons">
       <div class="reason reveal"><div class="num">1</div><div><h3>清掃を本業にするオーナーが担当します</h3><p>作業するのは、清掃を生涯の仕事に選んだフランチャイズのオーナー（個人事業主）です。自分の仕事として、責任を持って現場を受け持ちます。</p></div></div>
@@ -259,9 +310,8 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section>
+<section class="alt" id="price">
   <div class="wrap">
-    <span class="eyebrow">PRICE</span>
     <h2>料金の目安</h2>
     <p class="lead">料金は、場所の広さと作業の量を現地で見て決めます。下は目安です。</p>
     <div class="tabs" role="tablist">
@@ -285,17 +335,26 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p class="small">1回1時間の作業の場合です。必要な時間は、広さと作業の内容を現地で確かめて決めます。</p>
     </div>
     <div class="panel" id="p2" role="tabpanel">
-      <div class="mansion">
-        <h3>建物を見て、お見積もりします</h3>
-        <p>マンションの共用部は、階数・戸数・ゴミ置き場の有無などで作業がかなり変わります。現地を拝見してから、月の回数に合わせたお見積もりをお出しします。</p>
-      </div>
+      <table class="price">
+        <thead><tr><th>回数</th><th>月額（税別）</th><th>1時間あたり</th></tr></thead>
+        <tbody>
+          <tr class="pick"><td>月1回</td><td class="m">5,000円</td><td class="h">5,000円</td></tr>
+          <tr><td>月2回</td><td class="m">8,000円</td><td class="h">4,000円</td></tr>
+          <tr><td>週1回</td><td class="m">15,000円</td><td class="h">3,464円</td></tr>
+          <tr><td>週2回</td><td class="m">25,000円</td><td class="h">2,887円</td></tr>
+          <tr><td>週3回</td><td class="m">35,000円</td><td class="h">2,692円</td></tr>
+          <tr><td>週4回</td><td class="m">40,800円</td><td class="h">2,400円</td></tr>
+          <tr><td>週5回</td><td class="m">52,800円</td><td class="h">2,400円</td></tr>
+          <tr><td>週6回</td><td class="m">62,400円</td><td class="h">2,400円</td></tr>
+        </tbody>
+      </table>
+      <p class="small">1回1時間の作業の場合です。階数・戸数・ゴミ置き場の有無などで必要な時間が変わるため、現地を拝見してお見積もりします。</p>
     </div>
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap">
-    <span class="eyebrow">CASE</span>
     <h2>神奈川でお任せいただいている現場</h2>
     <p class="lead">お客様の名前は伏せています。</p>
     <div class="cases">
@@ -306,9 +365,8 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap">
-    <span class="eyebrow">FLOW</span>
     <h2>ご依頼までの流れ</h2>
     <div class="steps">
       <div class="step reveal"><h3>ご相談</h3><p>下のボタンから、物件の場所と気になっていることをお送りください。</p></div>
@@ -319,11 +377,11 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="contact">
-  <div class="wrap">
-    <div class="cta reveal">
-      <span class="eyebrow" style="color:#fff;opacity:.8">CONTACT</span>
-      <h2>清掃のこと、まずはご相談ください</h2>
+<section class="film outro" id="contact" style="padding:0">
+  <div class="stage">
+    <div class="vid c" aria-hidden="true"><video muted playsinline preload="none" data-src="mov/c.mp4" data-poster="mov/c.webp"></video></div>
+    <div class="scene s5">
+      <h2>清掃のこと、<br>まずはご相談ください</h2>
       <p>物件の場所と、気になっていることだけでも大丈夫です。</p>
       <a class="btn js-form js-main" href="#contact" target="_blank" rel="noopener">相談フォームをひらく <span class="arrow">›</span></a>
       <a class="btn ghost js-mail" href="mailto:koshikawa@aqx.jp?subject=%E6%B8%85%E6%8E%83%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">メールで送る</a>
@@ -336,6 +394,7 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap row">
     <span>株式会社アクア</span>
   </div>
+  <div class="wrap"><p class="src">街並みと地図はCGです。地図の柱の高さは、市区町ごとの件数に合わせています。<br>国土交通省 Project PLATEAU（横浜市3D都市モデル・航空写真）、国土数値情報（行政区域データ）（国土交通省）を加工して作成　© OpenStreetMap contributors</p></div>
 </footer>
 
 <div class="dock"><a class="btn js-form" href="#contact">清掃について相談する <span class="arrow">›</span></a></div>
@@ -358,7 +417,7 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   if (dock && contact && "IntersectionObserver" in window) {
     new IntersectionObserver(function(es){
       es.forEach(function(e){ dock.classList.toggle("hide", e.isIntersecting); });
-    }, { threshold: 0.2 }).observe(contact);
+    }, { rootMargin: "0px 0px -60% 0px" }).observe(contact);
   }
   var tabs = document.querySelectorAll(".tab");
   tabs.forEach(function(t){
@@ -376,6 +435,121 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   } else {
     els.forEach(function(el){ el.classList.add("in"); });
   }
+})();
+</script>
+<script>
+(function(){
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var save = navigator.connection && navigator.connection.saveData;
+  if (calm || save) { return; }
+  document.documentElement.classList.add("motion");
+
+  function clamp(v){ return v < 0 ? 0 : v > 1 ? 1 : v; }
+  function seg(p, a, b){ return clamp((p - a) / (b - a)); }
+  function ease(t){ return t * t * (3 - 2 * t); }
+
+  var film = document.getElementById("film"), outro = document.getElementById("contact");
+  film.classList.add("run"); outro.classList.add("run");
+  var sc = [1, 2, 3, 4].map(function(i){ return film.querySelector(".s" + i); });
+  var s5 = outro.querySelector(".s5");
+  s5.style.opacity = 1; s5.style.visibility = "visible";
+  var lis = film.querySelectorAll(".troubles li"), cnt = document.getElementById("cnt");
+  var after = film.querySelector(".after"), bar = film.querySelector(".ba i"), box = film.querySelector(".ba");
+  var la = film.querySelector(".la"), lb = film.querySelector(".lb");
+
+  function Clip(sel, last){
+    this.box = document.querySelector(sel); this.v = this.box.querySelector("video");
+    this.v.muted = true; this.last = last; this.ready = false; this.played = false;
+    if (this.v.dataset.poster) { this.v.poster = this.v.dataset.poster; }
+  }
+  Clip.prototype.load = function(){
+    if (this.ready) { return; }
+    this.ready = true; this.v.preload = "auto"; this.v.src = this.v.dataset.src; this.v.load();
+  };
+  Clip.prototype.play = function(){
+    if (this.played) { return; }
+    this.played = true; this.load();
+    var self = this, q = this.v.play();
+    if (q && q.catch) { q.catch(function(e){ if (self.last && e.name === "NotAllowedError") { self.v.removeAttribute("src"); self.v.poster = self.last; self.v.load(); } }); }
+  };
+  Clip.prototype.pause = function(){ if (this.played && !this.v.ended && !this.v.paused) { this.v.pause(); } };
+  Clip.prototype.resume = function(){ if (this.played && !this.v.ended && this.v.paused && this.v.hasAttribute("src")) { var q = this.v.play(); if (q && q.catch) { q.catch(function(){}); } } };
+  var A = new Clip(".vid.a"), B = new Clip(".vid.b", "mov/b.webp"), C = new Clip(".vid.c");
+
+  var memo = new Map();
+  function set(el, k, v){
+    var m = memo.get(el); if (!m) { m = {}; memo.set(el, m); }
+    if (m[k] !== v) { m[k] = v; el.style[k] = v; }
+  }
+  function fade(el, a){ a = Math.round(a * 100) / 100; set(el, "opacity", String(a)); set(el, "visibility", a > 0.01 ? "visible" : "hidden"); return a; }
+  function scene(i, p, a, b, c, d){
+    var x = a === b ? 1 : ease(seg(p, a, b)), o = c === d ? 0 : ease(seg(p, c, d));
+    var f = fade(sc[i], x * (1 - o));
+    if (f > 0) { set(sc[i], "transform", "translate3d(0," + ((1 - x) * 26 - o * 26).toFixed(1) + "px,0)"); }
+    set(sc[i], "pointerEvents", f > 0.5 ? "auto" : "none");
+  }
+
+  var counting = false;
+  function count(){
+    if (counting) { return; }
+    counting = true;
+    var t0 = null;
+    function step(now){
+      if (t0 === null) { t0 = now; }
+      var t = clamp((now - t0) / 3200);
+      cnt.textContent = (Math.round(2500 * ease(t) / 10) * 10).toLocaleString("en-US");
+      if (t < 1) { requestAnimationFrame(step); }
+    }
+    cnt.textContent = "0";
+    requestAnimationFrame(step);
+  }
+
+  var fTop, fLen, vh, bw, asked = false;
+  function measure(){
+    vh = window.innerHeight; fTop = film.offsetTop; fLen = film.offsetHeight - vh; bw = box.clientWidth;
+  }
+  function draw(){
+    asked = false;
+    var y = window.pageYOffset, p = (y - fTop) / fLen;
+    if (p > 1.4) { A.pause(); B.pause(); return; }
+    p = clamp(p);
+    var a = fade(A.box, 1 - ease(seg(p, 0.12, 0.23)));
+    if (a > 0) { A.resume(); set(A.v, "transform", "scale(" + (1 + 0.3 * seg(p, 0, 0.23)).toFixed(3) + ")"); } else { A.pause(); }
+    if (p > 0.15) { B.load(); }
+    var b = fade(B.box, ease(seg(p, 0.48, 0.55)) * (1 - ease(seg(p, 0.71, 0.76))));
+    if (b > 0.5) { B.play(); count(); }
+    if (b > 0) { B.resume(); } else { B.pause(); }
+    scene(0, p, 0, 0, 0.09, 0.16);
+    scene(1, p, 0.2, 0.26, 0.44, 0.49);
+    for (var i = 0; i < lis.length; i++) {
+      var t = ease(seg(p, 0.25 + i * 0.04, 0.3 + i * 0.04));
+      set(lis[i], "opacity", t.toFixed(2)); set(lis[i], "transform", "translate3d(0," + ((1 - t) * 16).toFixed(1) + "px,0)");
+    }
+    scene(2, p, 0.49, 0.55, 0.7, 0.75);
+    scene(3, p, 0.75, 0.8, 2, 2);
+    var w = ease(seg(p, 0.81, 0.95));
+    set(after, "clipPath", "inset(0 " + ((1 - w) * 100).toFixed(1) + "% 0 0)");
+    set(bar, "transform", "translate3d(" + (w * bw).toFixed(1) + "px,0,0)");
+    set(bar, "opacity", w > 0 && w < 1 ? "1" : "0");
+    set(la, "opacity", seg(w, 0.22, 0.34).toFixed(2)); set(lb, "opacity", (1 - seg(w, 0.66, 0.78)).toFixed(2));
+  }
+  function ask(){ if (!asked) { asked = true; requestAnimationFrame(draw); } }
+  var wide = window.innerWidth;
+  window.addEventListener("scroll", ask, { passive: true });
+  window.addEventListener("resize", function(){
+    if (window.innerWidth === wide && Math.abs(window.innerHeight - vh) < 130) { return; }
+    wide = window.innerWidth; measure(); ask();
+  });
+  window.addEventListener("load", function(){ measure(); ask(); });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function(es, ob){
+      es.forEach(function(e){ if (e.isIntersecting) { C.load(); ob.disconnect(); } });
+    }, { rootMargin: "1500px 0px" }).observe(outro);
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { C.play(); C.resume(); } else { C.pause(); } });
+    }, { threshold: 0.25 }).observe(outro);
+  } else { C.play(); }
+  measure(); draw(); A.play();
 })();
 </script>
 </body>
